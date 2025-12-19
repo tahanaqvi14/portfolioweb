@@ -24,19 +24,19 @@ function Mainpage() {
     }
   }, [message]);
 
-  useEffect(() => {
-    if (cameBackFromLastPage) {
-      setShowIntro(false);
-      setHideIntro(true);
-    } else {
-      const timer = setTimeout(() => {
-        setShowIntro(false);
-        setTimeout(() => setHideIntro(true), 1000);
-      }, 4000);
+  // useEffect(() => {
+  //   if (cameBackFromLastPage) {
+  //     setShowIntro(false);
+  //     setHideIntro(true);
+  //   } else {
+  //     const timer = setTimeout(() => {
+  //       setShowIntro(false);
+  //       setTimeout(() => setHideIntro(true), 1000);
+  //     }, 4000);
 
-      return () => clearTimeout(timer);
-    }
-  }, [cameBackFromLastPage]);
+  //     return () => clearTimeout(timer);
+  //   }
+  // }, [cameBackFromLastPage]);
 
   useEffect(() => {
     document.body.style.overflow = showIntro ? "hidden" : "auto";
@@ -47,13 +47,13 @@ function Mainpage() {
 
   return (
     <div className="relative">
-      {!hideIntro && (
+      {/* {!hideIntro && (
         <div
           className={`fixed inset-0 z-50 transition-all duration-1000 ease-in-out transform ${showIntro ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-full pointer-events-none"}`}
         >
           <Intro />
         </div>
-      )}
+      )} */}
 
       <div className="relative h-screen overflow-hidden">
         <div className="fixed inset-0 z-0">

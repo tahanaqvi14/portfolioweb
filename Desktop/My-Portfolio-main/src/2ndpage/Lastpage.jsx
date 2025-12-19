@@ -33,6 +33,9 @@ import gb from "./icons/github1.svg"
 import link from "./icons/link.svg"
 import pyth from "./pics/python11.svg";
 import tkinter from "./pics/tkinter.svg";
+import nextjs from "./icons/nextjs.svg";
+import fastapi from "./icons/fastapi.svg";
+
 
 
 
@@ -446,8 +449,13 @@ const Lastpage = () => {
       document.body.classList.add('font-ready');
     });
   }, []);
-  const textLines = ["I CREATE WEBSITE", "WITH FULL OF", "PASSION AND", "DEDICATION."];
-  const textLines1 = ["ELEGANT CODE", "RELIABLE SYSTEMS."];
+
+
+
+
+
+  const textLines = ["WE DESIGN & BUILD", "MODERN WEB", "APPLICATIONS", "FOR BUSINESSES."];
+  const textLines1 = ["SCALABLE CODE", "RELIABLE SOLUTIONS."];
 
 
   return (
@@ -515,18 +523,39 @@ const Lastpage = () => {
 
             <div ref={mainTextRef} id="mainwala">
               <div className="main-text1" id="word">
-                {['S', 'P', 'A', 'R', 'K'].map((letter, i) => (
-                  <div className="letter" key={`spark-${i}`} ref={el => lettersRef.current[i] = el} style={{ overflow: 'hidden', position: 'relative' }}>
+                {['C', 'O', 'D', 'E'].map((letter, i) => (
+                  <div
+                    className="letter"
+                    key={`build-${i}`}
+                    ref={el => lettersRef.current[i] = el}
+                    style={{ overflow: 'hidden', position: 'relative' }}
+                  >
                     <span className="top" style={{ display: 'block' }}>{letter}</span>
-                    <span className="bottom" style={{ display: 'block', position: 'absolute', left: 0, top: 0 }}>{letter}</span>
+                    <span
+                      className="bottom"
+                      style={{ display: 'block', position: 'absolute', left: 0, top: 0 }}
+                    >
+                      {letter}
+                    </span>
                   </div>
                 ))}
               </div>
+
               <div className="main-text" id="word2">
-                {['C', 'H', 'A', 'N', 'G', 'E'].map((letter, i) => (
-                  <div className="letter" key={`change-${i}`} ref={el => lettersRef.current[i + 5] = el} style={{ overflow: 'hidden', position: 'relative' }}>
+                {['S', 'T', 'A', 'C', 'K'].map((letter, i) => (
+                  <div
+                    className="letter"
+                    key={`better-${i}`}
+                    ref={el => lettersRef.current[i + 5] = el}
+                    style={{ overflow: 'hidden', position: 'relative' }}
+                  >
                     <span className="top" style={{ display: 'block' }}>{letter}</span>
-                    <span className="bottom" style={{ display: 'block', position: 'absolute', left: 0, top: 0 }}>{letter}</span>
+                    <span
+                      className="bottom"
+                      style={{ display: 'block', position: 'absolute', left: 0, top: 0 }}
+                    >
+                      {letter}
+                    </span>
                   </div>
                 ))}
               </div>
@@ -560,9 +589,11 @@ const Lastpage = () => {
                 />
               </div>
               <div className="bottom-right" ref={bottomRightRef}>
-                <p>A PASSIONATE FULLSTACK<br />
-                  ENGINEER CRAFTING <br />
-                  PIXEL-PERFECT <br /> EXPERIENCES FROM PAKISTAN</p>
+                <p>A SOFTWARE DEVELOPMENT TEAM<br />
+                  BUILDING RELIABLE AND                <br />
+                  SCALABLE DIGITAL
+                  <br /> SOLUTIONS WORLDWIDE
+                </p>
               </div>
             </div>
           </div>
@@ -624,6 +655,9 @@ const Lastpage = () => {
           </section>
 
           <section className="stack-section">
+
+
+            {/* Project 1: ArtStay */}
             <div className="stack-slide non-last" ref={el => nonLastCardsRef.current[0] = el}>
               <div id="first1">
                 <div id="firstimage">
@@ -631,54 +665,38 @@ const Lastpage = () => {
                     <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
                       <div id="taskflow-main">
                         <div>
-                          <h1 id="taskflowtitle">CryptoTracker</h1>
+                          <h1 id="taskflowtitle">ArtStay</h1>
                           <p className="subheading mb-1">
-                            Your Global Crypto Companion - Prices, Legality & Travel Planner
+                            Hospitality Experience Website
                           </p>
                         </div>
-
                         <div className="flex gap-2 self-start">
                           <a
-                            href="https://github.com/tahanaqvi14/cryptotracker"
+                            href="https://kashmirartstay.com"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-gray-200 rounded-md text-black font-medium transition-all duration-200 hover:bg-gray-300 active:scale-95" id='submit-button1'
-                          >
-                            <img src={gb} alt="GitHub" className="w-16 h-16 p-1" />
-                            Code
-                          </a>
-
-                          <a
-                            href="https://github.com/tahanaqvi14/cryptotracker"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="px-4 py-2 text-sm flex items-center  justify-between gap-2 bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95" id='submit-button1'
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
                           >
                             <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
                             Demo
                           </a>
                         </div>
-
                       </div>
-                      <p id="calender">📅 April 2025</p>
                       <div>
                         <h2 id="about" className="mb-1">About This Project</h2>
                         <p id="aboutinfo">
-                          CryptoTracker is a comprehensive cryptocurrency platform that combines real-time market data with global legality insights and travel budgeting tools. It integrates multiple APIs and databases to deliver a 3-in-1 solution for crypto enthusiasts: live price tracking, worldwide regulatory mapping, and a crypto-powered travel calculator.
+                          A visually immersive hospitality website crafted for a premium art-inspired stay experience. The platform blends elegant UI/UX with smooth navigation to showcase culture, comfort, and luxury—turning visitors into guests through design-driven storytelling.
                         </p>
                       </div>
-
                       <div>
                         <h2 className="font-semibold text-white mb-1">Key Features</h2>
                         <div id="key">
-                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Real-Time Cryptocurrency Price</span>
-                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Interactive Global Crypto Legality Heatmap</span>
-                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Country-Specific Crypto Regulation Database</span>
-                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Light / dark mode</span>
-                          <span className="bg-[#29071B] text-pink-300 px-2 py-1 rounded-full">Dynamic Destination Recommendations Engine</span>
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Elegant UI/UX design</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Smooth navigation</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Art-inspired storytelling</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Premium stay experience showcase</span>
                         </div>
                       </div>
-
                       <div>
                         <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
                         <div id="tech">
@@ -686,35 +704,22 @@ const Lastpage = () => {
                             <img src={react} alt="React" className="w-4 h-4" />
                             <p>React</p>
                           </span>
-
-                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
-                            <img src={node} alt="Node.js" className="w-4 h-4" />
-                            <p>Node.js</p>
-                          </span>
-
                           <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
                             <img src={tailwind} alt="Tailwind" className="w-4 h-4" />
                             <p>Tailwind</p>
                           </span>
-
-                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
-                            <img src={mongo} alt="MongoDB" className="w-4 h-4" />
-                            <p>MongoDB</p>
-                          </span>
                         </div>
                       </div>
-
                       <div className="flex items-center justify-between text-xs text-green-600">
                         <span className="flex items-center gap-1">🟢 Development Completed</span>
                       </div>
-
                     </div>
-
                   </div>
                 </div>
               </div>
             </div>
 
+            {/* Project 2: MedExel Academy */}
             <div className="stack-slide non-last" ref={el => nonLastCardsRef.current[1] = el}>
               <div id="first1">
                 <div id="firstimage">
@@ -722,60 +727,100 @@ const Lastpage = () => {
                     <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
                       <div id="taskflow-main">
                         <div>
-                          <h1 id="taskflowtitle">CodeArena</h1>
+                          <h1 id="taskflowtitle">MedExel Academy</h1>
                           <p className="subheading mb-1">
-                            A Real-Time Platform for Competitive Programming & Coding Battles
+                            AI-Powered MDCAT Platform
                           </p>
                         </div>
-
                         <div className="flex gap-2 self-start">
-
                           <a
-                            href="https://github.com/tahanaqvi14/bugwar-updated/tree/main"
+                            href="https://www.medexelacademy.com"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-gray-200 rounded-md text-black font-medium transition-all duration-200 hover:bg-gray-300 active:scale-95" id='submit-button1'
-                          >
-                            <img src={gb} alt="GitHub" className="w-16 h-16 p-1" />
-                            Code
-                          </a>
-
-                          <a
-                            href="https://competitivecodingarena.onrender.com"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="px-4 py-2 text-sm flex items-center  justify-between gap-2 bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95" id='submit-button1'
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
                           >
                             <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
                             Demo
                           </a>
-
                         </div>
-
                       </div>
-
-
-                      <p id="calender">📅 Dec 2025</p>
-
-
                       <div>
                         <h2 id="about" className="mb-1">About This Project</h2>
                         <p id="aboutinfo">
-                          CodeArena is a real-time competitive coding platform where users are matched based on rank for head-to-head coding battles. Players compete in 10-minute matches, solve rank-based questions, earn points for correct answers, and view live leaderboards, match history, and detailed scoreboards—all powered by the MERN stack, GraphQL, and WebSockets.
+                          A complete end-to-end EdTech platform built for Pakistan’s leading MDCAT preparation institute. Developed using Next.js and FastAPI, with AI-powered automation (n8n) to streamline content delivery, user management, and analytics—delivering a scalable, high-performance learning ecosystem.
                         </p>
                       </div>
-
                       <div>
                         <h2 className="font-semibold text-white mb-1">Key Features</h2>
                         <div id="key">
-                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Real-time player matchmaking based on user rank</span>
-                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Live score updates using WebSockets</span>
-                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Match history with individual match scores</span>
-                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Post-match scoreboard displaying detailed results</span>
-                          <span className="bg-[#29071B] text-pink-300 px-2 py-1 rounded-full">Real-time, low-latency gameplay built on MERN stack with GraphQL</span>
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">AI-powered automation</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">User management</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Scalable platform</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Next.js + FastAPI stack</span>
                         </div>
                       </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
+                        <div id="tech">
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={nextjs} alt="Next.js" className="w-4 h-4" />
+                            <p>Next.js</p>
+                          </span>
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={fastapi} alt="FastAPI" className="w-4 h-4" />
+                            <p>FastAPI</p>
+                          </span>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between text-xs text-green-600">
+                        <span className="flex items-center gap-1">🟢 Development Completed</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
 
+            {/* Project 3: Sufi Science Center */}
+            <div className="stack-slide non-last" ref={el => nonLastCardsRef.current[2] = el}>
+              <div id="first1">
+                <div id="firstimage">
+                  <div className="title">
+                    <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
+                      <div id="taskflow-main">
+                        <div>
+                          <h1 id="taskflowtitle">Sufi Science Center</h1>
+                          <p className="subheading mb-1">
+                            E-Commerce & Vendor Dashboard System
+                          </p>
+                        </div>
+                        <div className="flex gap-2 self-start">
+                          <a
+                            href="https://sufisciencecenter.info"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
+                          >
+                            <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
+                            Demo
+                          </a>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 id="about" className="mb-1">About This Project</h2>
+                        <p id="aboutinfo">
+                          A full-featured e-commerce platform with Vendor and Admin Dashboards, designed and developed end-to-end. Includes user management, order tracking, analytics, and control panels, combined with a clean UI/UX and reliable backend integrations for smooth business operations.
+                        </p>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Key Features</h2>
+                        <div id="key">
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Vendor and Admin dashboards</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Order tracking & analytics</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">User management system</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Clean UI/UX</span>
+                        </div>
+                      </div>
                       <div>
                         <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
                         <div id="tech">
@@ -783,37 +828,277 @@ const Lastpage = () => {
                             <img src={react} alt="React" className="w-4 h-4" />
                             <p>React</p>
                           </span>
-
                           <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
                             <img src={node} alt="Node.js" className="w-4 h-4" />
-                            <p>Node</p>
+                            <p>Node.js</p>
                           </span>
-
                           <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
-                            <img src={graphql} alt="Tailwind" className="w-4 h-4" />
-                            <p>Graphql</p>
-                          </span>
-
-                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
-                            <img src={websocket} alt="Tailwind" className="w-4 h-4" />
-                            <p>Websockets</p>
+                            <img src={mongo} alt="MongoDB" className="w-4 h-4" />
+                            <p>MongoDB</p>
                           </span>
                         </div>
                       </div>
-
                       <div className="flex items-center justify-between text-xs text-green-600">
-                        <span className="flex items-center gap-1">🟡 Near Completion</span>
+                        <span className="flex items-center gap-1">🟢 Development Completed</span>
                       </div>
-
                     </div>
-
                   </div>
                 </div>
-
-
+              </div>
+            </div>
+            {/* Project 4: Clinic Management System */}
+            <div className="stack-slide non-last" ref={el => nonLastCardsRef.current[3] = el}>
+              <div id="first1">
+                <div id="firstimage">
+                  <div className="title">
+                    <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
+                      <div id="taskflow-main">
+                        <div>
+                          <h1 id="taskflowtitle">Clinic Management System</h1>
+                          <p className="subheading mb-1">
+                            Healthcare SaaS Platform
+                          </p>
+                        </div>
+                        <div className="flex gap-2 self-start">
+                          <a
+                            href="http://clinic-management-system-t4pq.vercel.app/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
+                          >
+                            <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
+                            Demo
+                          </a>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 id="about" className="mb-1">About This Project</h2>
+                        <p id="aboutinfo">
+                          A scalable Clinic Management SaaS built to digitize healthcare operations. Features centralized patient records, appointment scheduling, role-based access, and an intuitive interface—helping clinics reduce manual work and manage operations efficiently.
+                        </p>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Key Features</h2>
+                        <div id="key">
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Centralized patient records</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Appointment scheduling</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Role-based access control</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Intuitive interface</span>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
+                        <div id="tech">
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={react} alt="React" className="w-4 h-4" />
+                            <p>React</p>
+                          </span>
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={node} alt="Node.js" className="w-4 h-4" />
+                            <p>Node.js</p>
+                          </span>
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={mongo} alt="MongoDB" className="w-4 h-4" />
+                            <p>MongoDB</p>
+                          </span>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between text-xs text-green-600">
+                        <span className="flex items-center gap-1">🟢 Development Completed</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
 
+            {/* Project 5: Amazon Author Partners */}
+            <div className="stack-slide non-last" ref={el => nonLastCardsRef.current[4] = el}>
+              <div id="first1">
+                <div id="firstimage">
+                  <div className="title">
+                    <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
+                      <div id="taskflow-main">
+                        <div>
+                          <h1 id="taskflowtitle">Amazon Author Partners</h1>
+                          <p className="subheading mb-1">
+                            Publishing Services Platform
+                          </p>
+                        </div>
+                        <div className="flex gap-2 self-start">
+                          <a
+                            href="https://www.amazonauthorpartners.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
+                          >
+                            <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
+                            Demo
+                          </a>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 id="about" className="mb-1">About This Project</h2>
+                        <p id="aboutinfo">
+                          A conversion-focused corporate website for a professional Amazon publishing and author services company. Designed to communicate trust, clarity, and premium service offerings—positioning the brand as a reliable publishing partner for authors worldwide.
+                        </p>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Key Features</h2>
+                        <div id="key">
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Conversion-focused design</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Clear presentation of services</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Trust-building UI/UX</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Global author targeting</span>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
+                        <div id="tech">
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={nextjs} alt="Next.js" className="w-4 h-4" />
+                            <p>Next.js</p>
+                          </span>
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={tailwind} alt="Tailwind" className="w-4 h-4" />
+                            <p>Tailwind</p>
+                          </span>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between text-xs text-green-600">
+                        <span className="flex items-center gap-1">🟢 Development Completed</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Project 6: Emperor Medical Billings */}
+            <div className="stack-slide non-last" ref={el => nonLastCardsRef.current[5] = el}>
+              <div id="first1">
+                <div id="firstimage">
+                  <div className="title">
+                    <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
+                      <div id="taskflow-main">
+                        <div>
+                          <h1 id="taskflowtitle">Emperor Medical Billings</h1>
+                          <p className="subheading mb-1">
+                            Healthcare Services Website
+                          </p>
+                        </div>
+                        <div className="flex gap-2 self-start">
+                          <a
+                            href="https://emperormedicalbillings.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
+                          >
+                            <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
+                            Demo
+                          </a>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 id="about" className="mb-1">About This Project</h2>
+                        <p id="aboutinfo">
+                          A responsive, professional marketing website for a U.S.-based medical billing company. Built to clearly present complex healthcare billing services, system integrations, and outcomes—helping providers quickly understand value and take action.
+                        </p>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Key Features</h2>
+                        <div id="key">
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Responsive marketing site</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Clear service presentation</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">U.S. healthcare focus</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Fast performance</span>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
+                        <div id="tech">
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={nextjs} alt="Next.js" className="w-4 h-4" />
+                            <p>Next.js</p>
+                          </span>
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={tailwind} alt="Tailwind" className="w-4 h-4" />
+                            <p>Tailwind</p>
+                          </span>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between text-xs text-green-600">
+                        <span className="flex items-center gap-1">🟢 Development Completed</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Project 7: Emperor Book Publisher */}
+            <div className="stack-slide non-last" ref={el => nonLastCardsRef.current[6] = el}>
+              <div id="first1">
+                <div id="firstimage">
+                  <div className="title">
+                    <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
+                      <div id="taskflow-main">
+                        <div>
+                          <h1 id="taskflowtitle">Emperor Book Publisher</h1>
+                          <p className="subheading mb-1">
+                            Publishing Agency Website
+                          </p>
+                        </div>
+                        <div className="flex gap-2 self-start">
+                          <a
+                            href="https://www.emperorbookpublisher.com"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
+                          >
+                            <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
+                            Demo
+                          </a>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 id="about" className="mb-1">About This Project</h2>
+                        <p id="aboutinfo">
+                          A polished publishing agency website showcasing end-to-end book publishing solutions. Designed with a clean, authoritative layout that guides authors from discovery to consultation while reinforcing brand credibility.
+                        </p>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Key Features</h2>
+                        <div id="key">
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">End-to-end book publishing solutions</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Clean and authoritative design</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Guided author workflow</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Brand credibility reinforcement</span>
+                        </div>
+                      </div>
+                      <div>
+                        <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
+                        <div id="tech">
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={nextjs} alt="Next.js" className="w-4 h-4" />
+                            <p>Next.js</p>
+                          </span>
+                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
+                            <img src={tailwind} alt="Tailwind" className="w-4 h-4" />
+                            <p>Tailwind</p>
+                          </span>
+                        </div>
+                      </div>
+                      <div className="flex items-center justify-between text-xs text-green-600">
+                        <span className="flex items-center gap-1">🟢 Development Completed</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Project 8: NSAF Clothing */}
             <div className="stack-slide last-slide" ref={el => stackSlidesRef.current[0] = el}>
               <div id="first1">
                 <div id="firstimage">
@@ -821,85 +1106,62 @@ const Lastpage = () => {
                     <div className="card-container bg-[#111111] min-w-full p-6 rounded-xl shadow-md max-w-md w-full space-y-5">
                       <div id="taskflow-main">
                         <div>
-                          <h1 id="taskflowtitle">LexiMind AI</h1>
+                          <h1 id="taskflowtitle">NSAF Clothing</h1>
                           <p className="subheading mb-1">
-                            AI-Powered Vocabulary Builder
+                            Modern E-Commerce Store
                           </p>
                         </div>
-
                         <div className="flex gap-2 self-start">
-
                           <a
-                            href="https://github.com/tahanaqvi14/Personal-AI-powered-Vocabulary-trainer"
+                            href="https://nsaf-collection.vercel.app"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-gray-200 rounded-md text-black font-medium transition-all duration-200 hover:bg-gray-300 active:scale-95" id='submit-button1'
-                          >
-                            <img src={gb} alt="GitHub" className="w-16 h-16 p-1" />
-                            Code
-                          </a>
-
-                          <a
-                            href="https://ai-vocab-builder-frontend.onrender.com/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="px-4 py-2 text-sm flex items-center  justify-between gap-2 bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95" id='submit-button1'
+                            className="px-4 py-2 text-sm flex items-center gap-2 justify-between bg-blue-600 text-white rounded-md font-medium transition-all duration-200 hover:bg-blue-700 active:scale-95"
                           >
                             <img src={link} alt="Demo Link" className="w-16 h-16 p-1" />
                             Demo
                           </a>
                         </div>
                       </div>
-                      <p id="calender">📅 Nov 2025</p>
                       <div>
                         <h2 id="about" className="mb-1">About This Project</h2>
                         <p id="aboutinfo">
-                        AI-Powered Vocabulary Builder is a full-stack web application that helps users systematically build and test their English vocabulary. Users can log in, review stored words, and take AI-evaluated quizzes, while admins can curate the word list by adding new vocabulary with meanings and example sentences. The system uses Google’s Gemini model to evaluate user answers, giving smart feedback instead of simple right/wrong checks.
+                          A sleek, modern e-commerce website built for a growing fashion brand. Features a seamless shopping experience, smart product presentation, and fast performance—boosting brand visibility and online sales.
                         </p>
                       </div>
-
                       <div>
                         <h2 className="font-semibold text-white mb-1">Key Features</h2>
                         <div id="key">
-                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">AI-powered quiz
-                          </span>
-                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">User authentication & roles</span>
-                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Word review (All users)</span>
-                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Word management (Admin)
-                          </span>
-                          <span className="bg-[#29071B] text-pink-300 px-2 py-1 rounded-full">Interactive dashboard</span>
+                          <span className="bg-[#0D1633] text-[#93C2F7] px-2 py-1 rounded-full">Seamless shopping experience</span>
+                          <span className="bg-[#041A14] text-green-300 px-2 py-1 rounded-full">Smart product presentation</span>
+                          <span className="bg-[#1F073B] text-purple-300 px-2 py-1 rounded-full">Fast performance</span>
+                          <span className="bg-[#230D0D] text-orange-300 px-2 py-1 rounded-full">Modern and sleek UI</span>
                         </div>
                       </div>
                       <div>
                         <h2 className="font-semibold text-white mb-1">Technology Stack</h2>
                         <div id="tech">
                           <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
-                            <img src={react} alt="React" className="w-4 h-4" />
-                            <p>React</p>
+                            <img src={nextjs} alt="Next.js" className="w-4 h-4" />
+                            <p>Next.js</p>
                           </span>
-
                           <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
-                            <img src={gemini} alt="Node.js" className="w-4 h-4" />
-                            <p>Gemini AI</p>
+                            <img src={tailwind} alt="Tailwind" className="w-4 h-4" />
+                            <p>Tailwind</p>
                           </span>
-
-                          <span className="inline-flex items-center gap-2 px-2 py-1 text-white border border-neutral-400 rounded-md">
-                            <img src={node} alt="Node.js" className="w-4 h-4" />
-                            <p>Node JS</p>
-                          </span>
-
                         </div>
                       </div>
-
                       <div className="flex items-center justify-between text-xs text-green-600">
                         <span className="flex items-center gap-1">🟢 Development Completed</span>
                       </div>
-
                     </div>
                   </div>
                 </div>
               </div>
             </div>
+
+
+
           </section>
 
           <div className="normal-scroll"></div>

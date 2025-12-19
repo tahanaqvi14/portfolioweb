@@ -14,7 +14,8 @@ export default function HeroSection() {
   const setShowAbout = Store((state) => state.setShowAbout);
   const {cameBackFromLastPage } = Store();
 
-  let delay = cameBackFromLastPage ? 0.3 : 4.5;
+  // let delay = cameBackFromLastPage ? 0.3 : 4.5; 
+  let delay = 0;
 
   useGSAP(() => {
     gsap.from(navbarleft.current, {
@@ -25,7 +26,7 @@ export default function HeroSection() {
     });
     gsap.to(navbarright.current, {
       duration: 3,              // 5 seconds total
-      scrambleText: "Taha Naqvi",
+      scrambleText: "Clovix AI",
       chars: "!<>-_\\/[]{}—=+*^?#",
       revealDelay: 0.1,         // start revealing quickly
       speed: 1,                 // slow flicker for gradual effect
@@ -38,7 +39,7 @@ export default function HeroSection() {
   return (
     <section className=" text-white flex items-center ">
       <div className="max-w-3xl">
-        <p ref={navbarleft} className="text-[#D7AFFB] font-medium text-2xl">Hi, I am</p>
+        <p ref={navbarleft} className="text-[#D7AFFB] font-medium text-2xl">Hello, we are</p>
         <h1 ref={navbarright} className="sm:text-8xl text-6xl font-semibold text-[#D1D5DC] drop-shadow-md mt-2">
           
         </h1>

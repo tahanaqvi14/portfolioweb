@@ -10,8 +10,8 @@ export default function HeroSection2() {
   const typedElement = useRef(null);
   const {cameBackFromLastPage } = Store();
 
-  let delay = cameBackFromLastPage ? 0.3 : 4.7;
-
+  // let delay = cameBackFromLastPage ? 0.3 : 4.7;
+  let delay = 0;
   useGSAP(() => {
     gsap.from(typedElement.current, {
       y: -70,
@@ -25,9 +25,9 @@ export default function HeroSection2() {
   useEffect(() => {
     const typed = new Typed(typedElement.current, {
       strings: [
-        "Software Engineer",
-        "Full Stack Developer",
-        "Web Application Engineer",
+        "We build websites,SaaS, mobile applications, AI automation",
+        "We help businesses digitally transform with scalable, future-ready technology.",
+        // "Web Application Engineer",
       ],
       typeSpeed: 70,
       backSpeed: 20,

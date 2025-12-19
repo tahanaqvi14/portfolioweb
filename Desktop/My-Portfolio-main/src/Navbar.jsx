@@ -96,8 +96,8 @@ const Navbar = () => {
   const setShowAbout = Store((state) => state.setShowAbout);
   const {cameBackFromLastPage } = Store();
 
-  let delay = cameBackFromLastPage ? 0.3 : 4.5;
-
+  // let delay = cameBackFromLastPage ? 0.3 : 4.5;
+  let delay = 0;
   const navbarleft = useRef();
   const navbarright = useRef();
   const navbarright1 = useRef();
@@ -113,7 +113,7 @@ const Navbar = () => {
       opacity: 0,
       delay: delay,
     });
-    gsap.from([navbarright.current, navbarright1.current], {
+    gsap.from(navbarright1.current, {
       y: -50,
       duration: 1,
       opacity: 0,
@@ -134,8 +134,8 @@ const Navbar = () => {
   return (
     <nav className="flex items-center justify-between space-x-6 p-4 mx-auto w-screen text-gray-300">
       <StyledWrapper ref={navbarleft}>
-        <button aria-label="Taha Naqvi">
-          <span className="pointer-events-auto font-medium">Taha Naqvi</span>
+        <button aria-label="Clovix AI">
+          <span className="pointer-events-auto font-medium">Clovix AI</span>
         </button>
       </StyledWrapper>
       <ul className="flex space-x-2 text-sm pointer-events-auto justify-end"
@@ -147,7 +147,7 @@ const Navbar = () => {
           gap: window.innerWidth < 430 ? "1rem" : undefined,
         }} */}
 
-        <li ref={navbarright}>
+        {/* <li ref={navbarright}>
           <a
             onMouseEnter={() => animateIn(top, top1)}
             onMouseLeave={() => animateOut(top, top1)}
@@ -158,7 +158,7 @@ const Navbar = () => {
             <span ref={top} className="text top">Resume</span>
             <span ref={top1} className="text bottom">Resume</span>
           </a>
-        </li>
+        </li> */}
         <li ref={navbarright1}>
           <button
             onMouseEnter={() => animateIn(top2, top11)}
@@ -167,8 +167,8 @@ const Navbar = () => {
             onClick={() => setShowAbout(true)}
             className="gsap block border border-[#2C2C2C] text-white px-4 py-2 rounded hover:bg-[#F5F0CD] hover:text-black transition duration-300 ease-in-out hover:shadow-[0_0_35px_12px_rgba(255,255,255,0.5)]"
           >
-            <span ref={top2} className="text top">About Me</span>
-            <span ref={top11} className="text bottom">About Me</span>
+            <span ref={top2} className="text top">About Us</span>
+            <span ref={top11} className="text bottom">About Us</span>
           </button>
         </li>
       </ul>
