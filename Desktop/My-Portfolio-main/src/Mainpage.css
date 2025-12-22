@@ -2,7 +2,7 @@
 
 body {
   background: linear-gradient(135deg, #0d0d0b, #0f0a06);
-
+  /* background-color: greenyellow; */
   /* background-color: #022291; */
 }
 ::-webkit-scrollbar {

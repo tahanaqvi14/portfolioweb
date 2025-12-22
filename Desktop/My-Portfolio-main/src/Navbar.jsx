@@ -165,7 +165,7 @@ const Navbar = () => {
             onMouseLeave={() => animateOut(top2, top11)}
             href="#about"
             onClick={() => setShowAbout(true)}
-            className="gsap block border border-[#2C2C2C] text-white px-4 py-2 rounded hover:bg-[#F5F0CD] hover:text-black transition duration-300 ease-in-out hover:shadow-[0_0_35px_12px_rgba(255,255,255,0.5)]"
+            className="gsap block border border-[#2C2C2C] text-black px-4 py-2 rounded hover:bg-[#F5F0CD] hover:text-black transition duration-300 ease-in-out hover:shadow-[0_0_35px_12px_rgba(255,255,255,0.5)]"
           >
             <span ref={top2} className="text top">About Us</span>
             <span ref={top11} className="text bottom">About Us</span>

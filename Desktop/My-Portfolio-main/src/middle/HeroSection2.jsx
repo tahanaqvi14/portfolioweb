@@ -41,7 +41,7 @@ export default function HeroSection2() {
   return (
     <section className=" text-white  flex items-center">
       <div className="">
-        <p className="sm:text-3xl text-2xl text-[#6A7282] font-bold">
+        <p className="sm:text-3xl text-2xl text-[#363534] font-bold">
           <span ref={typedElement} /> {/* Attach the ref here */}
         </p>
       </div>

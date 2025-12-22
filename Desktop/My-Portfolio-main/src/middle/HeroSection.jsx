@@ -4,9 +4,7 @@ import gsap from 'gsap'
 import Store from '../assets/Store';
 import ScrambleTextPlugin from "gsap/ScrambleTextPlugin";
 
-
 gsap.registerPlugin(ScrambleTextPlugin);
-
 
 export default function HeroSection() {    
   const navbarleft = useRef();
@@ -24,6 +22,7 @@ export default function HeroSection() {
       opacity: 0,
       delay: delay
     });
+
     gsap.to(navbarright.current, {
       duration: 3,              // 5 seconds total
       scrambleText: "Clovix AI",
@@ -34,13 +33,11 @@ export default function HeroSection() {
     });
   });
 
-
-
   return (
     <section className=" text-white flex items-center ">
       <div className="max-w-3xl">
         <p ref={navbarleft} className="text-[#D7AFFB] font-medium text-2xl">Hello, we are</p>
-        <h1 ref={navbarright} className="sm:text-8xl text-6xl font-semibold text-[#D1D5DC] drop-shadow-md mt-2">
+        <h1 ref={navbarright} className="sm:text-8xl text-6xl font-semibold text-black drop-shadow-md mt-2">
           
         </h1>
         {/* <h2 className="text-5xl font-bold text-gray-500 mt-2">

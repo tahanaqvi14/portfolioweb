@@ -18,9 +18,6 @@ const MatterScene = () => {
     Matter.use("matter-attractors");
     Matter.use("matter-wrap");
 
-
-
-
     function runMatter() {
       var Engine = Matter.Engine,
         Events = Matter.Events,
@@ -46,7 +43,7 @@ const MatterScene = () => {
           width: dimensions.width,
           height: dimensions.height,
           wireframes: false,
-          background: "transparent",
+          background: "#DDEEFF",
         },
       });
 
@@ -106,7 +103,7 @@ const MatterScene = () => {
             frictionAir: 0.02,
             angle: Math.round(Math.random() * 360),
             render: {
-              fillStyle: '#222222',
+              fillStyle: '#D4780B',
               strokeStyle: `#000000`,
               lineWidth: 2,
             },
@@ -121,7 +118,7 @@ const MatterScene = () => {
           friction: 0,
           frictionAir: 0.01,
           render: {
-            fillStyle: r > 0.3 ? `#27292d` : `#444444`,
+            fillStyle: r > 0.3 ? `#4EA2E5` : `#52CCCC`,
             strokeStyle: `#000000`,
             lineWidth: 2,
           },
@@ -134,7 +131,7 @@ const MatterScene = () => {
           friction: 0,
           frictionAir: 0,
           render: {
-            fillStyle: r > 0.3 ? `#334443` : `#222222`,
+            fillStyle: r > 0.3 ? `#53CCCD` : `#D4780B`,
             strokeStyle: `#111111`,
             lineWidth: 4,
           },
@@ -147,7 +144,7 @@ const MatterScene = () => {
           friction: 0.6,
           frictionAir: 0.8,
           render: {
-            fillStyle: `#191919`,
+            fillStyle: `#1A365D`,
             strokeStyle: `#111111`,
             lineWidth: 3,
           },
